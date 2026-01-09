@@ -1,0 +1,53 @@
+/* @media screen and(min-width:320px)and (max-width:570) {
+
+    #nav{
+        flex-direction: column;
+        background-color: black !important;
+    }
+    .nav-links{
+        flex-direction: column;
+    }
+    
+} */
+
+
+@media screen and (min-width:320px) and (max-width:570px) { /* for mobile  */
+    
+
+    #nav{
+        flex-direction: column;
+        background-color: black !important;
+    }
+    .nav-links{
+        flex-direction: column;
+    }
+
+    #th4-paragraph-div{
+        flex-direction: column !important;
+    }
+    
+
+    .class{
+        width: unset;
+    }
+    
+
+
+
+}
+
+
+@media screen and (min-width:571px) and (max-width:768px){  /* for tablete  */
+
+    #nav{
+        flex-direction: column;
+        background-color: black !important;
+    }
+    .nav-links{
+        flex-direction: column;
+    }
+
+    #th4-paragraph-div{
+        flex-direction: column !important;
+    }
+}
